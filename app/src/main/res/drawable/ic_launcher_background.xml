@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Тёплый тёмный фон в тон фотографии -->
+    <path android:pathData="M0,0h108v108h-108z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="0" android:startY="0"
+                android:endX="108" android:endY="108">
+                <item android:offset="0.0" android:color="#FF4A3A2C"/>
+                <item android:offset="0.45" android:color="#FF2E241B"/>
+                <item android:offset="1.0" android:color="#FF14100C"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Мягкое световое пятно сверху-справа, как на фото -->
+    <path android:pathData="M108,0 L108,64 Q66,52 54,0 Z"
+        android:fillColor="#FF6B5340"
+        android:fillAlpha="0.35"/>
+
+    <!-- Намёк на деревянную поверхность -->
+    <path android:pathData="M0,86h108v22h-108z"
+        android:fillColor="#FF3A2C20"/>
+    <path android:pathData="M0,90h108v1.2h-108z"
+        android:fillColor="#FF55402E" android:fillAlpha="0.5"/>
+    <path android:pathData="M0,97h108v1h108z"
+        android:fillColor="#FF55402E" android:fillAlpha="0.3"/>
+    <path android:pathData="M0,103h108v1.4h-108z"
+        android:fillColor="#FF241B14" android:fillAlpha="0.6"/>
+</vector>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Медиа записи: фото, видео, документы -->
+    <external-files-path
+        name="external_files_path"
+        path="." />
+
+    <!-- Внутренняя папка приложения (запасной вариант) -->
+    <files-path
+        name="internal_files"
+        path="." />
+
+    <!-- Готовые документы публикации -->
+    <cache-path
+        name="publish"
+        path="publish/" />
+
+    <!-- Временные архивы для «Поделиться» -->
+    <cache-path
+        name="cache"
+        path="." />
+</paths>

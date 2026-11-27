@@ -1,0 +1,25 @@
+# ==== Android / Gradle ====
+.gradle/
+build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# ==== Keystore и подписи (на случай, если ключ случайно окажется в проекте) ====
+*.jks
+*.keystore
+keystore.properties
+
+# ==== IDE ====
+.idea/
+*.iml
+.DS_Store
+
+# ==== Логи и временные файлы ====
+*.log
+*.tmp
+*.bak
+
+# ==== Firebase / Google Services (если используете) ====
+google-services.json

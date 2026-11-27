@@ -1,0 +1,1661 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="?attr/colorPrimary"
+        android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
+        app:popupTheme="@style/PopupMenuDark" />
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <androidx.core.widget.NestedScrollView
+            android:id="@+id/help_scroll"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fillViewport="true"
+            android:padding="16dp"
+            android:clipToPadding="false">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingBottom="96dp">
+
+                <!-- ==================== ЗАГОЛОВОК ==================== -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Руководство пользователя"
+                    android:gravity="center"
+                    android:textSize="24sp"
+                    android:textStyle="bold"
+                    android:textColor="?attr/textPrimaryColor"
+                    android:layout_marginBottom="8dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Подробное описание всех экранов и функций приложения Аппик"
+                    android:textSize="14sp"
+                    android:textColor="?attr/textSecondaryColor"
+                    android:layout_marginBottom="16dp" />
+
+                <!-- ==================== СОДЕРЖАНИЕ (ССЫЛКИ) ==================== -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/section_contents"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp"
+                    app:cardCornerRadius="8dp"
+                    app:cardElevation="2dp"
+                    app:cardBackgroundColor="?attr/cardBackground">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="16dp">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Содержание"
+                            android:gravity="center"
+                            android:textSize="18sp"
+                            android:textStyle="bold"
+                            android:textColor="?attr/textPrimaryColor"
+                            android:layout_marginBottom="4dp" />
+
+                        <TextView
+                            android:id="@+id/toc_01"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="1. О приложении"
+                            android:textSize="20sp"
+                            android:textColor="?attr/colorPrimary"
+                            android:background="?attr/selectableItemBackground"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:paddingTop="6dp"
+                            android:paddingBottom="6dp" />
+
+                        <TextView
+                            android:id="@+id/toc_02"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="2. Первый запуск — 3 шага"
+                            android:textSize="20sp"
+                            android:textColor="?attr/colorPrimary"
+                            android:background="?attr/selectableItemBackground"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:paddingTop="6dp"
+                            android:paddingBottom="6dp" />
+
+                        <TextView
+                            android:id="@+id/toc_03"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="3. Главный экран"
+                            android:textSize="20sp"
+                            android:textColor="?attr/colorPrimary"
+                            android:background="?attr/selectableItemBackground"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:paddingTop="6dp"
+                            android:paddingBottom="6dp" />
+
+                        <TextView
+                            android:id="@+id/toc_04"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="4. Группы объектов"
+                            android:textSize="20sp"
+                            android:textColor="?attr/colorPrimary"
+                            android:background="?attr/selectableItemBackground"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:paddingTop="6dp"
+                            android:paddingBottom="6dp" />
+
+                        <TextView
+                            android:id="@+id/toc_05"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="5. Экран объекта"
+                            android:textSize="20sp"
+                            android:textColor="?attr/colorPrimary"
+                            android:background="?attr/selectableItemBackground"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:paddingTop="6dp"
+                            android:paddingBottom="6dp" />
+
+                        <TextView
+                            android:id="@+id/toc_06"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="6. Экран группы записей"
+                            android:textSize="20sp"
+                            android:textColor="?attr/colorPrimary"
+                            android:background="?attr/selectableItemBackground"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:paddingTop="6dp"
+                            android:paddingBottom="6dp" />
+
+                        <TextView
+                            android:id="@+id/toc_07"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="7. Создание и редактирование записи"
+                            android:textSize="20sp"
+                            android:textColor="?attr/colorPrimary"
+                            android:background="?attr/selectableItemBackground"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:paddingTop="6dp"
+                            android:paddingBottom="6dp" />
+
+                        <TextView
+                            android:id="@+id/toc_08"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="8. Типы полей — 12 вариантов"
+                            android:textSize="20sp"
+                            android:textColor="?attr/colorPrimary"
+                            android:background="?attr/selectableItemBackground"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:paddingTop="6dp"
+                            android:paddingBottom="6dp" />
+
+                        <TextView
+                            android:id="@+id/toc_09"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="9. Перенос и копирование записей"
+                            android:textSize="20sp"
+                            android:textColor="?attr/colorPrimary"
+                            android:background="?attr/selectableItemBackground"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:paddingTop="6dp"
+                            android:paddingBottom="6dp" />
+
+                        <TextView
+                            android:id="@+id/toc_10"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="10. Фото и видео"
+                            android:textSize="20sp"
+                            android:textColor="?attr/colorPrimary"
+                            android:background="?attr/selectableItemBackground"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:paddingTop="6dp"
+                            android:paddingBottom="6dp" />
+
+                        <TextView
+                            android:id="@+id/toc_11"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="11. Документы"
+                            android:textSize="20sp"
+                            android:textColor="?attr/colorPrimary"
+                            android:background="?attr/selectableItemBackground"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:paddingTop="6dp"
+                            android:paddingBottom="6dp" />
+
+                        <TextView
+                            android:id="@+id/toc_12"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="12. Поиск"
+                            android:textSize="20sp"
+                            android:textColor="?attr/colorPrimary"
+                            android:background="?attr/selectableItemBackground"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:paddingTop="6dp"
+                            android:paddingBottom="6dp" />
+
+                        <TextView
+                            android:id="@+id/toc_13"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="13. Статистика и отчёты"
+                            android:textSize="20sp"
+                            android:textColor="?attr/colorPrimary"
+                            android:background="?attr/selectableItemBackground"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:paddingTop="6dp"
+                            android:paddingBottom="6dp" />
+
+                        <TextView
+                            android:id="@+id/toc_14"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="14. Экспорт и импорт"
+                            android:textSize="20sp"
+                            android:textColor="?attr/colorPrimary"
+                            android:background="?attr/selectableItemBackground"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:paddingTop="6dp"
+                            android:paddingBottom="6dp" />
+
+                        <TextView
+                            android:id="@+id/toc_15"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="15. Облако и синхронизация"
+                            android:textSize="20sp"
+                            android:textColor="?attr/colorPrimary"
+                            android:background="?attr/selectableItemBackground"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:paddingTop="6dp"
+                            android:paddingBottom="6dp" />
+
+                        <TextView
+                            android:id="@+id/toc_16"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="16. Настройки"
+                            android:textSize="20sp"
+                            android:textColor="?attr/colorPrimary"
+                            android:background="?attr/selectableItemBackground"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:paddingTop="6dp"
+                            android:paddingBottom="6dp" />
+
+                        <TextView
+                            android:id="@+id/toc_17"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="17. Экран «О приложении»"
+                            android:textSize="20sp"
+                            android:textColor="?attr/colorPrimary"
+                            android:background="?attr/selectableItemBackground"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:paddingTop="6dp"
+                            android:paddingBottom="6dp" />
+
+                        <TextView
+                            android:id="@+id/toc_18"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="18. Полезные советы"
+                            android:textSize="20sp"
+                            android:textColor="?attr/colorPrimary"
+                            android:background="?attr/selectableItemBackground"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:paddingTop="6dp"
+                            android:paddingBottom="6dp" />
+
+                        <TextView
+                            android:id="@+id/toc_19"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="19. Если что-то не работает"
+                            android:textSize="20sp"
+                            android:textColor="?attr/colorPrimary"
+                            android:background="?attr/selectableItemBackground"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:paddingTop="6dp"
+                            android:paddingBottom="6dp" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- ==================== 1. О ПРИЛОЖЕНИИ ==================== -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/section_01"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp"
+                    app:cardCornerRadius="8dp"
+                    app:cardElevation="2dp"
+                    app:cardBackgroundColor="?attr/cardBackground">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="16dp">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="1. О приложении"
+                            android:gravity="center"
+                            android:textSize="18sp"
+                            android:textStyle="bold"
+                            android:textColor="?attr/textPrimaryColor"
+                            android:layout_marginBottom="8dp" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Аппик — универсальный конструктор для учёта чего угодно. Приложение не привязано к конкретной сфере: вы сами решаете, что вести, и сами называете это своими словами.
+\nПодходит для самых разных задач:
+\n• Оборудование, автомобили, инструменты — материальный учёт.
+\n• Проекты, задачи, заявки — работа и планирование.
+\n• Коллекции книг, фильмов, растений — личные интересы.
+\n• Ремонты, прививки, визиты — история событий.
+\nКак это устроено. Вы создаёте объект — например, конкретный станок или автомобиль. Внутри него ведёте записи: каждая со своим заголовком, описанием и набором дополнительных полей, которые вы настроили сами. Записи раскладываются по группам, порядок меняется перетаскиванием, а любую запись можно перенести или скопировать в другой объект или группу — вместе со всеми прикреплёнными файлами.
+\nВаши данные хранятся на устройстве, приложение работает без интернета. Резервную копию можно сохранить в файл, отправить в мессенджер или подключить своё облако — тогда копии будут уходить туда автоматически.
+\nАвтор приложения — Букин В.В."
+                            android:textSize="20sp"
+                            android:textColor="?attr/textSecondaryColor"
+                            android:lineSpacingExtra="4dp" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- ==================== 2. ПЕРВЫЙ ЗАПУСК ==================== -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/section_02"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp"
+                    app:cardCornerRadius="8dp"
+                    app:cardElevation="2dp"
+                    app:cardBackgroundColor="?attr/cardBackground">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="16dp">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="2. Первый запуск — 3 шага"
+                            android:gravity="center"
+                            android:textSize="18sp"
+                            android:textStyle="bold"
+                            android:textColor="?attr/textPrimaryColor"
+                            android:layout_marginBottom="8dp" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="\nПри самом первом запуске открывается мастер настройки из трёх шагов. Сверху видно, на каком шаге вы находитесь, и полоса прогресса. Ответы можно изменить позже: Настройки → «Переименовать термины».
+\nШаг 1. Что вы будете учитывать?
+\nВведите название одного объекта в единственном и множественном числе. Например: «Станок» и «Станки», «Автомобиль» и «Автомобили», «Проект» и «Проекты». Эти слова будут использоваться по всему приложению — в заголовках, подсказках и меню. Кнопка «Далее» станет активной только когда заполнены оба поля.
+\nШаг 2. Что вы будете записывать внутрь?
+\nВведите название записи в единственном и множественном числе. Например: «Ремонт» и «Ремонты», «Запись» и «Записи», «Задача» и «Задачи».
+\nШаг 3. Настройка полей.
+\n• Тип для поля «Заголовок» — название записи. По умолчанию «Текст», но можно выбрать любой из 12 типов, например «Дата».
+\n• Тип для поля «Содержимое» — описание записи.
+\n• Если выбран тип «Выбор из списка» или «Множественный выбор» — появится поле, где нужно ввести варианты через запятую.
+\n• Если выбран тип «Дата» или «Дата и время» — появится флажок «Предзаполнять текущей датой/временем».
+\n• Ниже — список дополнительных полей (до 10). Кнопка «+ Добавить поле» открывает настройку: название, тип, варианты, обязательность, автозаполнение.
+\n• Поля можно перетаскивать за ручку слева — порядок в этом списке определяет порядок полей в форме записи.
+\n• Нажатие на поле — редактировать. Крестик справа — удалить.
+\nПоследняя кнопка называется «Начать работу» — она сохраняет настройки и открывает главный экран.
+\nВажно про смену типа. Если вы меняете тип поля, в котором уже есть данные, приложение предупредит об этом и попросит подтверждение: старые значения этого поля будут очищены, потому что они несовместимы с новым типом. То же самое при удалении поля с данными."
+                            android:textSize="20sp"
+                            android:textColor="?attr/textSecondaryColor"
+                            android:lineSpacingExtra="4dp"
+                            android:layout_marginBottom="12dp" />
+
+                        <ImageView
+                            android:id="@+id/shot_01_onboarding_step1"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:adjustViewBounds="true"
+                            android:scaleType="fitCenter"
+                            android:src="@drawable/shot_01_onboarding_step1"
+                            android:contentDescription="Онбординг, шаг 1"
+                            android:layout_marginBottom="12dp" />
+
+                        <ImageView
+                            android:id="@+id/shot_02_onboarding_step3"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:adjustViewBounds="true"
+                            android:scaleType="fitCenter"
+                            android:src="@drawable/shot_02_onboarding_step3"
+                            android:contentDescription="Онбординг, шаг 3" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- ==================== 3. ГЛАВНЫЙ ЭКРАН ==================== -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/section_03"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp"
+                    app:cardCornerRadius="8dp"
+                    app:cardElevation="2dp"
+                    app:cardBackgroundColor="?attr/cardBackground">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="16dp">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="3. Главный экран"
+                            android:gravity="center"
+                            android:textSize="18sp"
+                            android:textStyle="bold"
+                            android:textColor="?attr/textPrimaryColor"
+                            android:layout_marginBottom="8dp" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="\nВ заголовке сверху отображается название приложения и слово, которым вы назвали объекты во множественном числе.
+\nНа экране два типа карточек:
+\n• Группы объектов (папки) — идут первыми, выделены фоном.
+\n• Объекты без группы — идут ниже, отделены разделителем.
+\nЧто можно делать:
+\n• Нажать на группу — откроется список объектов внутри неё.
+\n• Нажать на объект — откроется экран его записей.
+\n• Долгое нажатие на группу — меню: «Редактировать», «Удалить», «Поделиться», «Сохранить».
+\n• Долгое нажатие на объект — меню: «Редактировать», «Удалить», «Поделиться», «Сохранить», «Переместить в группу».
+\n• Потянуть за ручку слева от карточки — изменить порядок вручную. Порядок сохраняется сразу.
+\n• Перетащить объект и отпустить на группе — появится вопрос, переместить ли объект в эту группу.
+\n• Красная точка справа на карточке объекта — внутри есть непрочитанные записи.
+\nКнопки внизу экрана:
+\n• Слева (иконка папки) — создать новую группу объектов.
+\n• Справа (плюс) — добавить новый объект без группы.
+\nМеню в верхней панели (три точки и лупа):
+\n• Лупа — глобальный поиск по всему приложению.
+\n• «Экспорт» — сохранить полный архив данных.
+\n• «Экспорт по дате» — архив только за выбранный период.
+\n• «Импорт» — загрузить данные из архива.
+\n• «Статистика» — сводка и встроенные отчёты.
+\n• «Настройки» — внешний вид, облако, термины.
+\n• «Помощь» — это руководство."
+                            android:textSize="20sp"
+                            android:textColor="?attr/textSecondaryColor"
+                            android:lineSpacingExtra="4dp"
+                            android:layout_marginBottom="12dp" />
+
+                        <ImageView
+                            android:id="@+id/shot_03_main_list"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:adjustViewBounds="true"
+                            android:scaleType="fitCenter"
+                            android:src="@drawable/shot_03_main_list"
+                            android:contentDescription="Главный экран"
+                            android:layout_marginBottom="12dp" />
+
+                        <ImageView
+                            android:id="@+id/shot_04_main_longpress"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:adjustViewBounds="true"
+                            android:scaleType="fitCenter"
+                            android:src="@drawable/shot_04_main_longpress"
+                            android:contentDescription="Меню долгого нажатия на объекте" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- ==================== 4. ГРУППЫ ОБЪЕКТОВ ==================== -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/section_04"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp"
+                    app:cardCornerRadius="8dp"
+                    app:cardElevation="2dp"
+                    app:cardBackgroundColor="?attr/cardBackground">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="16dp">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:text="4. Группы объектов"
+                            android:textSize="18sp"
+                            android:textStyle="bold"
+                            android:textColor="?attr/textPrimaryColor"
+                            android:layout_marginBottom="8dp" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="\nГруппы помогают разложить объекты по категориям: «Гараж», «Офис», «Склад», «Дача».
+\nВнутри группы:
+\n• Название группы отображается в заголовке экрана.
+\n• Кнопка «плюс» справа внизу — добавить новый объект сразу в эту группу.
+\n• Долгое нажатие на название группы в заголовке — меню «Переименовать» и «Удалить».
+\n• Нажатие на объект — перейти к его записям.
+\n• Долгое нажатие на объект — «Редактировать», «Удалить», «Поделиться», «Сохранить», «Переместить в группу». В списке для переноса первым пунктом идёт «Без группы» — так объект можно вернуть в общий список главного экрана.
+\n• Потянуть за ручку слева — изменить порядок объектов внутри группы.
+\nВажно про удаление группы. Объекты внутри неё НЕ удаляются. Они становятся «без группы», попадают в общий список главного экрана и сохраняют все свои записи и файлы. Удаляется только сама папка."
+                            android:textSize="20sp"
+                            android:textColor="?attr/textSecondaryColor"
+                            android:lineSpacingExtra="4dp"
+                            android:layout_marginBottom="12dp" />
+
+                        <ImageView
+                            android:id="@+id/shot_05_machine_group"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:adjustViewBounds="true"
+                            android:scaleType="fitCenter"
+                            android:src="@drawable/shot_05_machine_group"
+                            android:contentDescription="Экран группы объектов" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- ==================== 5. ЭКРАН ОБЪЕКТА ==================== -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/section_05"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp"
+                    app:cardCornerRadius="8dp"
+                    app:cardElevation="2dp"
+                    app:cardBackgroundColor="?attr/cardBackground">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="16dp">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="5. Экран объекта"
+                            android:gravity="center"
+                            android:textSize="18sp"
+                            android:textStyle="bold"
+                            android:textColor="?attr/textPrimaryColor"
+                            android:layout_marginBottom="8dp" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="\nЗдесь вы ведёте историю по выбранному объекту. На экране два типа карточек: группы записей (папки, идут первыми) и записи без группы (ниже, через разделитель).
+\nЧто можно делать:
+\n• Нажать на группу — откроется список записей внутри неё.
+\n• Нажать на запись — откроется форма просмотра и редактирования. Отметка «непрочитано» при этом снимается автоматически.
+\n• Долгое нажатие на группу — «Редактировать», «Удалить», «Поделиться», «Сохранить».
+\n• Долгое нажатие на запись — шесть действий: «Редактировать», «Удалить», «Поделиться», «Сохранить», «Переместить в…», «Копировать в…». Подробнее о двух последних — в разделе 9.
+\n• Потянуть за ручку слева — изменить порядок. Группы переставляются между группами, записи — между записями.
+\n• Перетащить запись и отпустить на группе — появится вопрос о переносе записи в эту группу.
+\nКнопки внизу:
+\n• Слева (папка) — создать группу записей.
+\n• Справа (плюс) — добавить запись без группы.
+\nЧто видно на карточке записи:
+\n• Заголовок — то, что вы ввели в основное поле.
+\n• Содержимое — одна строка описания.
+\n• Превью до двух дополнительных полей, например «Статус: В работе · Оценка: ★★★★☆». Рейтинг показывается звёздами, прогресс — процентами. Пустые значения и неснятые флажки в превью не попадают.
+\n• Красная точка справа — запись ещё не открывали.
+\nПро удаление группы записей. Записи внутри неё не удаляются — они становятся «без группы» и остаются на этом же экране объекта."
+                            android:textSize="20sp"
+                            android:textColor="?attr/textSecondaryColor"
+                            android:lineSpacingExtra="4dp"
+                            android:layout_marginBottom="12dp" />
+
+                        <ImageView
+                            android:id="@+id/shot_06_machine_details"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:adjustViewBounds="true"
+                            android:scaleType="fitCenter"
+                            android:src="@drawable/shot_06_machine_details"
+                            android:contentDescription="Экран объекта"
+                            android:layout_marginBottom="12dp" />
+
+                        <ImageView
+                            android:id="@+id/shot_07_field_longpress"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:adjustViewBounds="true"
+                            android:scaleType="fitCenter"
+                            android:src="@drawable/shot_07_field_longpress"
+                            android:contentDescription="Меню записи" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- ==================== 6. ГРУППА ЗАПИСЕЙ ==================== -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/section_06"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp"
+                    app:cardCornerRadius="8dp"
+                    app:cardElevation="2dp"
+                    app:cardBackgroundColor="?attr/cardBackground">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="16dp">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="6. Экран группы записей"
+                            android:gravity="center"
+                            android:textSize="18sp"
+                            android:textStyle="bold"
+                            android:textColor="?attr/textPrimaryColor"
+                            android:layout_marginBottom="8dp" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="\nОткрывается, когда вы нажимаете на группу внутри объекта. В заголовке — название группы.
+\n• Показаны только записи этой группы, в заданном вами порядке.
+\n• Кнопка «плюс» справа внизу — добавить запись сразу в эту группу.
+\n• Нажатие на запись — открыть её.
+\n• Долгое нажатие — те же шесть действий, что и на экране объекта, включая перенос и копирование в любой другой объект или группу.
+\n• Потянуть за ручку слева — изменить порядок записей внутри группы.
+\nЭтот экран удобен, когда история большая: например, «Ремонты 2025», «Плановое ТО», «Документы» — каждая группа со своим списком."
+                            android:textSize="20sp"
+                            android:textColor="?attr/textSecondaryColor"
+                            android:lineSpacingExtra="4dp"
+                            android:layout_marginBottom="12dp" />
+
+                        <ImageView
+                            android:id="@+id/shot_08_group_fields"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:adjustViewBounds="true"
+                            android:scaleType="fitCenter"
+                            android:src="@drawable/shot_08_group_fields"
+                            android:contentDescription="Экран группы записей" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- ==================== 7. СОЗДАНИЕ ЗАПИСИ ==================== -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/section_07"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp"
+                    app:cardCornerRadius="8dp"
+                    app:cardElevation="2dp"
+                    app:cardBackgroundColor="?attr/cardBackground">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="16dp">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="7. Создание и редактирование записи"
+                            android:gravity="center"
+                            android:textSize="18sp"
+                            android:textStyle="bold"
+                            android:textColor="?attr/textPrimaryColor"
+                            android:layout_marginBottom="8dp" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="\nФорма записи собирается автоматически из тех полей, которые вы настроили.
+\nПорядок на экране:
+\n1. Заголовок — основное поле, его тип вы выбрали на шаге 3.
+\n2. Содержимое — второе основное поле.
+\n3. Дополнительные поля — в том порядке, в котором вы их расставили.
+\n4. Блок «Фото и видео» с миниатюрами.
+\n5. Блок «Документы» (появляется, только если есть документы).
+\n6. Кнопка добавления файлов (плюс).
+\n7. Кнопка «Сохранить».
+\nКак заполнять:
+\n• Текстовые поля: первая буква предложения делается заглавной автоматически — в начале текста и после точки, восклицательного и вопросительного знака, а также после перевода строки. Для полей Email, ссылки и пароля автокапитализация отключена.
+\n• Обязательные поля помечены при настройке. Если такое поле не заполнено, при сохранении появится подсказка, и запись не сохранится, пока вы не заполните его.
+\n• Поля «Дата» и «Дата и время» с включённым автозаполнением при создании новой записи сразу содержат текущее значение — его можно изменить. При редактировании существующей записи автозаполнение не срабатывает: сохраняется то, что было введено раньше.
+\nПрикреплённые файлы:
+\n• Кнопка «плюс» под блоком медиа открывает выбор источника: «Сделать фото», «Записать видео», «Выбрать фото/видео», «Выбрать документ».
+\n• Крестик на миниатюре или справа от документа — удалить файл.
+\n• Нажатие на миниатюру — открыть на весь экран.
+\nСохранение: кнопка «Сохранить» внизу. После сохранения экран закрывается, а список обновляется.
+\nВажно: при удалении записи все прикреплённые к ней файлы тоже удаляются с устройства. Если вам нужна независимая копия — используйте «Копировать в…» (раздел 9)."
+                            android:textSize="20sp"
+                            android:textColor="?attr/textSecondaryColor"
+                            android:lineSpacingExtra="4dp"
+                            android:layout_marginBottom="12dp" />
+
+                        <ImageView
+                            android:id="@+id/shot_09_add_field_form"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:adjustViewBounds="true"
+                            android:scaleType="fitCenter"
+                            android:src="@drawable/shot_09_add_field_form"
+                            android:contentDescription="Форма записи"
+                            android:layout_marginBottom="12dp" />
+
+                        <ImageView
+                            android:id="@+id/shot_10_media_source"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:adjustViewBounds="true"
+                            android:scaleType="fitCenter"
+                            android:src="@drawable/shot_10_media_source"
+                            android:contentDescription="Выбор источника файла" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- ==================== 8. ТИПЫ ПОЛЕЙ ==================== -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/section_08"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp"
+                    app:cardCornerRadius="8dp"
+                    app:cardElevation="2dp"
+                    app:cardBackgroundColor="?attr/cardBackground">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="16dp">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="8. Типы полей — 12 вариантов"
+                            android:gravity="center"
+                            android:textSize="18sp"
+                            android:textStyle="bold"
+                            android:textColor="?attr/textPrimaryColor"
+                            android:layout_marginBottom="8dp" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="\nТип поля определяет, как значение вводится, как отображается и в каких отчётах участвует. Все 12 типов доступны и для основных полей (Заголовок, Содержимое), и для дополнительных.
+\n📝 Текст — обычная строка. Подходит для названий, комментариев, номеров.
+\n🔢 Число — только цифры, можно с дробной частью. Клавиатура числовая. Такие поля можно суммировать и усреднять в отчётах.
+\n📅 Дата — выбор из календаря, хранится в формате «дд.мм.гггг». Можно включить автозаполнение текущей датой.
+\n🕐 Дата и время — календарь плюс время, формат «дд.мм.гггг чч:мм». Тоже поддерживает автозаполнение.
+\n☑️ Флажок (Да/Нет) — один переключатель. Удобно для «Выполнено», «Оплачено», «Гарантия». Снятый флажок не показывается в превью карточки.
+\n📋 Выбор из списка — выпадающий список, выбрать можно только один вариант. Варианты вводятся через запятую при настройке. Например «Статус: Новый, В работе, Готово». По таким полям строится отчёт «Распределение по полю».
+\n✅ Множественный выбор — список с галочками, можно отметить несколько вариантов. Например «Теги: Важное, Срочное, Личное».
+\n🔗 Ссылка (URL) — клавиатура, удобная для ввода интернет-адресов. Автокапитализация отключена.
+\n📧 Email — клавиатура с символом @ и точкой. Автокапитализация отключена.
+\n📞 Телефон — цифровая клавиатура.
+\n⭐ Рейтинг — от 1 до 5 звёзд. В карточке показывается звёздами: ★★★★☆. В отчётах доступно среднее значение по объектам.
+\n📊 Прогресс — ползунок от 0 до 100 процентов. В карточке показывается как «75%». В отчётах доступно среднее значение по объектам.
+\nДополнительные настройки поля:
+\n• «Обязательное поле» — запись не сохранится, пока поле пустое.
+\n• «Предзаполнять текущей датой/временем» — доступно только для типов «Дата» и «Дата и время».
+\nПорядок полей в форме записи = порядок в списке на шаге 3. Меняется перетаскиванием за ручку слева."
+                            android:textSize="20sp"
+                            android:textColor="?attr/textSecondaryColor"
+                            android:lineSpacingExtra="4dp"
+                            android:layout_marginBottom="12dp" />
+
+                        <ImageView
+                            android:id="@+id/shot_11_template_dialog"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:adjustViewBounds="true"
+                            android:scaleType="fitCenter"
+                            android:src="@drawable/shot_11_template_dialog"
+                            android:contentDescription="Настройка дополнительного поля"
+                            android:layout_marginBottom="12dp" />
+
+                        <ImageView
+                            android:id="@+id/shot_12_field_types_form"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:adjustViewBounds="true"
+                            android:scaleType="fitCenter"
+                            android:src="@drawable/shot_12_field_types_form"
+                            android:contentDescription="Форма с рейтингом, прогрессом и списком" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- ==================== 9. ПЕРЕНОС И КОПИРОВАНИЕ ==================== -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/section_09"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp"
+                    app:cardCornerRadius="8dp"
+                    app:cardElevation="2dp"
+                    app:cardBackgroundColor="?attr/cardBackground">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="16dp">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="9. Перенос и копирование записей"
+                            android:gravity="center"
+                            android:textSize="18sp"
+                            android:textStyle="bold"
+                            android:textColor="?attr/textPrimaryColor"
+                            android:layout_marginBottom="8dp" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="\nЛюбую запись можно переместить или скопировать в любой другой объект и в любую его группу — не только внутри текущего объекта.
+\nЗачем это нужно:
+\n• Перенос — запись оказалась не в том объекте, и вы исправляете ошибку. Или объект разделился на два.
+\n• Копирование — типовая запись подходит нескольким объектам. Например, одинаковый регламент ТО для похожих станков: заполнили один раз, скопировали остальным.
+\nКак это работает:
+\n1. Долгое нажатие на карточку записи (на экране объекта или внутри группы записей).
+\n2. Выберите «Переместить в…» или «Копировать в…».
+\n3. Шаг первый — выбор объекта. Открывается список всех объектов приложения. Рядом с названием через точку показана группа объектов, если объект в группе. Текущий объект помечен словом «(текущий)» — его тоже можно выбрать, чтобы просто переложить запись в другую группу.
+\n4. Шаг второй — выбор группы. Первым пунктом всегда идёт «Без группы», ниже — все группы записей выбранного объекта.
+\n5. Готово. Появится сообщение «Запись перемещена» или «Запись скопирована», список обновится.
+\nЧем отличаются режимы:
+\n• Заголовок, содержимое и все дополнительные поля — при переносе переезжают, при копировании дублируются.
+\n• Фото, видео, документы — при переносе остаются те же файлы; при копировании создаются отдельные копии файлов на устройстве.
+\n• Дата создания — при переносе сохраняется; у копии ставится текущая.
+\n• Отметка «прочитано» — при переносе сохраняется; копия считается непрочитанной и помечается красной точкой.
+\n• Исходная запись — при переносе исчезает из старого места; при копировании остаётся на месте.
+\nВажные детали:
+\n• Копия полностью независима: удаление одной записи не затронет файлы другой.
+\n• Если при переносе выбрать тот же объект и ту же группу, где запись уже лежит, появится сообщение «Запись уже в этом месте» — ничего не изменится.
+\n• Копировать в то же место можно — получится дубликат записи, это нормально.
+\n• Перенос внутри одного объекта доступен и перетаскиванием: потяните запись за ручку и отпустите на карточке группы."
+                            android:textSize="20sp"
+                            android:textColor="?attr/textSecondaryColor"
+                            android:lineSpacingExtra="4dp"
+                            android:layout_marginBottom="12dp" />
+
+                        <ImageView
+                            android:id="@+id/shot_13_transfer_pick_machine"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:adjustViewBounds="true"
+                            android:scaleType="fitCenter"
+                            android:src="@drawable/shot_13_transfer_pick_machine"
+                            android:contentDescription="Перенос: выбор объекта"
+                            android:layout_marginBottom="12dp" />
+
+                        <ImageView
+                            android:id="@+id/shot_14_transfer_pick_group"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:adjustViewBounds="true"
+                            android:scaleType="fitCenter"
+                            android:src="@drawable/shot_14_transfer_pick_group"
+                            android:contentDescription="Перенос: выбор группы" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- ==================== 10. ФОТО И ВИДЕО ==================== -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/section_10"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp"
+                    app:cardCornerRadius="8dp"
+                    app:cardElevation="2dp"
+                    app:cardBackgroundColor="?attr/cardBackground">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="16dp">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="10. Фото и видео"
+                            android:gravity="center"
+                            android:textSize="18sp"
+                            android:textStyle="bold"
+                            android:textColor="?attr/textPrimaryColor"
+                            android:layout_marginBottom="8dp" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="\nК каждой записи можно прикрепить неограниченное количество фото и видео.
+\nВ форме записи:
+\n• Файлы показаны сеткой квадратных миниатюр, прокручивается по горизонтали.
+\n• На миниатюре видео есть значок камеры или проигрывания — так его легко отличить от фото.
+\n• Крестик на миниатюре — удалить файл.
+\n• Нажатие — открыть галерею на весь экран.
+\nСъёмка:
+\n• «Сделать фото» — откроется камера. При первом использовании приложение попросит разрешение на камеру; оно нужно только для съёмки.
+\n• «Записать видео» — откроется видеокамера.
+\n• «Выбрать фото/видео» — выбор из галереи, можно отметить сразу несколько файлов.
+\nГалерея на весь экран:
+\n• Свайп влево и вправо — переход между файлами.
+\n• Сверху счётчик «X / Y» — какой файл из скольких открыт.
+\n• Видео автоматически ставится на паузу, когда вы переходите к другому файлу, и запускается, когда возвращаетесь.
+\nФото:
+\n• Увеличение двумя пальцами, максимальное увеличение — 10 раз.
+\n• Двойное нажатие — быстрый зум.
+\n• Поворот учитывается автоматически: снимки, сделанные вертикально, показываются правильно.
+\n• Долгое нажатие на фото — меню «Копировать фото»: сохранить изображение в выбранную папку на устройстве.
+\nВидео — встроенный плеер с управлениями:
+\n• Большая кнопка по центру — играть или пауза.
+\n• Ползунок времени, слева текущая позиция, справа общая длительность.
+\n• Кнопки «10» с иконками — перемотка назад и вперёд на 10 секунд.
+\n• Кнопка громкости — раскрывает ползунок громкости.
+\n• Кнопка скорости — выбор 0.5x, 0.75x, 1x, 1.25x, 1.5x, 2x.
+\n• Нажатие на видео показывает и скрывает панель управления.
+\n• Панель сама скрывается через 3 секунды без действий, чтобы не мешать просмотру."
+                            android:textSize="20sp"
+                            android:textColor="?attr/textSecondaryColor"
+                            android:lineSpacingExtra="4dp"
+                            android:layout_marginBottom="12dp" />
+
+                        <ImageView
+                            android:id="@+id/shot_15_gallery_photo"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:adjustViewBounds="true"
+                            android:scaleType="fitCenter"
+                            android:src="@drawable/shot_15_gallery_photo"
+                            android:contentDescription="Галерея на весь экран"
+                            android:layout_marginBottom="12dp" />
+
+                        <ImageView
+                            android:id="@+id/shot_16_video_controls"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:adjustViewBounds="true"
+                            android:scaleType="fitCenter"
+                            android:src="@drawable/shot_16_video_controls"
+                            android:contentDescription="Плеер видео с контролами" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- ==================== 11. ДОКУМЕНТЫ ==================== -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/section_11"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp"
+                    app:cardCornerRadius="8dp"
+                    app:cardElevation="2dp"
+                    app:cardBackgroundColor="?attr/cardBackground">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="16dp">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="11. Документы"
+                            android:gravity="center"
+                            android:textSize="18sp"
+                            android:textStyle="bold"
+                            android:textColor="?attr/textPrimaryColor"
+                            android:layout_marginBottom="8dp" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="\nКроме фото и видео к записи можно прикрепить файлы: инструкции, акты, чеки, договоры.
+\n• Добавить: кнопка «плюс» → «Выбрать документ».
+\n• Документы показываются отдельным списком под сеткой медиа. Блок «Документы» появляется только когда есть хотя бы один файл.
+\n• Слева иконка по типу файла: PDF, Word, текстовый файл или общий значок для остальных форматов.
+\n• В строке видно имя файла.
+\n• Нажатие на строку — открыть файл в приложении, которое умеет его показывать (просмотр PDF, офисное приложение и так далее). Если подходящего приложения на устройстве нет, файл не откроется — нужно установить просмотрщик.
+\n• Крестик справа — удалить документ из записи и с устройства.
+\nДокументы, как и фото, попадают в резервные копии и в архивы при экспорте, а при копировании записи дублируются отдельными файлами."
+                            android:textSize="20sp"
+                            android:textColor="?attr/textSecondaryColor"
+                            android:lineSpacingExtra="4dp"
+                            android:layout_marginBottom="12dp" />
+
+                        <ImageView
+                            android:id="@+id/shot_17_documents"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:adjustViewBounds="true"
+                            android:scaleType="fitCenter"
+                            android:src="@drawable/shot_17_documents"
+                            android:contentDescription="Блок Документы" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- ==================== 12. ПОИСК ==================== -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/section_12"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp"
+                    app:cardCornerRadius="8dp"
+                    app:cardElevation="2dp"
+                    app:cardBackgroundColor="?attr/cardBackground">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="16dp">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="12. Поиск"
+                            android:gravity="center"
+                            android:textSize="18sp"
+                            android:textStyle="bold"
+                            android:textColor="?attr/textPrimaryColor"
+                            android:layout_marginBottom="8dp" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="\nИконка лупы в верхней панели есть на любом экране — она открывает глобальный поиск по всей базе.
+\nЧто ищется:
+\n• Объекты — по названию.
+\n• Группы объектов и группы записей — по названию.
+\n• Записи — по заголовку, содержимому и значениям дополнительных полей, включая варианты из списков и названия самих полей.
+\nКак работает:
+\n• Поиск запускается сам, примерно через 0,3 секунды после того, как вы перестали печатать. Нажимать «Найти» не нужно.
+\n• Регистр букв не важен: «ремонт», «Ремонт» и «РЕМОНТ» дадут одинаковый результат.
+\n• Достаточно части слова — ищется совпадение внутри текста.
+\nЧто видно в результатах:
+\n• Тип найденного: объект, группа или запись (словами, которые вы задали при настройке).
+\n• Заголовок результата.
+\n• Подсказка ниже: в каком объекте и группе он находится, кусочек содержимого и совпавшее дополнительное поле — например «Статус: Готово».
+\n• Нажатие на результат — сразу переход к этому объекту, группе или записи.
+\nЕсли ничего не найдено, на экране появится сообщение об отсутствии результатов."
+                            android:textSize="20sp"
+                            android:textColor="?attr/textSecondaryColor"
+                            android:lineSpacingExtra="4dp"
+                            android:layout_marginBottom="12dp" />
+
+                        <ImageView
+                            android:id="@+id/shot_18_search"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:adjustViewBounds="true"
+                            android:scaleType="fitCenter"
+                            android:src="@drawable/shot_18_search"
+                            android:contentDescription="Экран поиска" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- ==================== 13. СТАТИСТИКА ==================== -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/section_13"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp"
+                    app:cardCornerRadius="8dp"
+                    app:cardElevation="2dp"
+                    app:cardBackgroundColor="?attr/cardBackground">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="16dp">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="13. Статистика и отчёты"
+                            android:gravity="center"
+                            android:textSize="18sp"
+                            android:textStyle="bold"
+                            android:textColor="?attr/textPrimaryColor"
+                            android:layout_marginBottom="8dp" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="\nЭкран статистики открывается из меню (три точки). Он показывает сводку и готовые отчёты — ничего настраивать вручную не нужно.
+\nДва списка сверху:
+\n• Область — «Все объекты», «Группа объектов», «Один объект». При выборе группы или объекта появится список, где нужно указать конкретную.
+\n• Период — «За всё время», «Этот месяц», «Прошлый месяц», «Последние 30 дней», «Этот год», «Свой диапазон…». Для своего диапазона откроется календарь, где отмечаются начало и конец.
+\nТри карточки-показателя (KPI):
+\n• Объектов — сколько объектов попало в выбранную область.
+\n• Групп — сколько групп записей внутри этих объектов.
+\n• Записей — сколько записей во всех этих объектах, включая записи внутри групп.
+\nВажно: показатели считаются строго по выбранной области и периоду.
+\n• «Все объекты» — итоги по всей базе.
+\n• «Группа объектов» — только объекты этой группы, их группы записей и их записи.
+\n• «Один объект» — один объект, число его групп записей и все его записи, в том числе лежащие внутри групп.
+\nНапример, если у станка 3 группы и 12 записей, из них 8 в группах и 4 без группы, при выборе этого станка карточки покажут: 1 объект, 3 группы, 12 записей.
+\nВстроенные отчёты:
+\nНиже показателей — список готовых отчётов. Он собирается автоматически:
+\n• «Записи по месяцам» — динамика количества записей, линейный график.
+\n• «Топ объектов по записям» — у каких объектов больше всего записей, столбчатая диаграмма.
+\n• «Записи по группам» — распределение по группам записей, круговая диаграмма.
+\nДополнительно для каждого подходящего дополнительного поля:
+\n• поле типа «Выбор из списка» → «Распределение по полю»: сколько записей с каждым значением, круговая диаграмма;
+\n• поле типа «Рейтинг» → «Средний рейтинг по объектам», таблица;
+\n• поле типа «Прогресс» → «Средний прогресс по объектам», таблица;
+\n• поле типа «Число» → «Сумма по объектам», таблица.
+\nЧем больше у вас числовых полей, рейтингов и списков — тем больше готовых отчётов появится в списке.
+\nЭкран отчёта:
+\n• Нажатие на карточку отчёта открывает его с учётом выбранных области и периода.
+\n• Сверху график (если для отчёта он предусмотрен), ниже таблица со значениями.
+\n• В меню есть кнопка обновления — пересчитать отчёт, если данные изменились.
+\n• Стрелка «назад» возвращает к списку отчётов.
+\nОтчёты только просмотра: они строятся по текущим данным и не сохраняются как отдельные настройки."
+                            android:textSize="20sp"
+                            android:textColor="?attr/textSecondaryColor"
+                            android:lineSpacingExtra="4dp"
+                            android:layout_marginBottom="12dp" />
+
+                        <ImageView
+                            android:id="@+id/shot_19_statistics_kpi"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:adjustViewBounds="true"
+                            android:scaleType="fitCenter"
+                            android:src="@drawable/shot_19_statistics_kpi"
+                            android:contentDescription="Экран статистики"
+                            android:layout_marginBottom="12dp" />
+
+                        <ImageView
+                            android:id="@+id/shot_20_report_view"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:adjustViewBounds="true"
+                            android:scaleType="fitCenter"
+                            android:src="@drawable/shot_20_report_view"
+                            android:contentDescription="Экран отчёта" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- ==================== 14. ЭКСПОРТ И ИМПОРТ ==================== -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/section_14"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp"
+                    app:cardCornerRadius="8dp"
+                    app:cardElevation="2dp"
+                    app:cardBackgroundColor="?attr/cardBackground">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="16dp">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="14. Экспорт и импорт данных"
+                            android:gravity="center"
+                            android:textSize="18sp"
+                            android:textStyle="bold"
+                            android:textColor="?attr/textPrimaryColor"
+                            android:layout_marginBottom="8dp" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="\nРезервная копия — это один архив .zip, внутри которого база данных и папка со всеми файлами. Такой архив можно хранить где угодно: на устройстве, на карте памяти, в облаке, в переписке.
+\nПолная копия:
+\n• Меню (три точки) → «Экспорт». Появится диалог с именем файла — его можно изменить. Затем выберите папку, куда сохранить.
+\nКопия за период:
+\n• Меню → «Экспорт по дате». Нажмите «Выбрать даты», отметьте начало и конец, затем «Сохранить архив» или «Отправить архив». В копию попадут только записи, созданные в этом периоде, и относящиеся к ним объекты, группы и файлы.
+\nКопия отдельной части:
+\nДолгое нажатие на карточке → «Сохранить»:
+\n• на объекте — архив этого объекта со всеми его записями, группами и файлами;
+\n• на группе объектов — архив всей группы;
+\n• на группе записей — архив этой группы;
+\n• на записи — архив одной записи с её файлами.
+\nОтправить сразу:
+\nДолгое нажатие → «Поделиться». Архив готовится во временной папке и передаётся в выбранное приложение: мессенджер, почту, файловый менеджер. Временный файл удаляется автоматически.
+\nИмпорт:
+\n• Меню → «Импорт». Появится предупреждение — прочитайте и нажмите «Продолжить». Выберите архив, созданный этим приложением.
+\n• Импорт работает в режиме объединения: ничего не удаляется.
+\n• Объекты и группы с совпадающими названиями объединяются с существующими, новые добавляются.
+\n• Записи узнаются по объекту и дате создания. Если такая запись уже есть, она обновляется только когда в архиве версия новее. Если записи нет — она добавляется.
+\n• Значения дополнительных полей перепривязываются к вашим текущим полям, поэтому данные не теряются даже если порядок полей другой.
+\n• Файлы из архива копируются в память приложения; при совпадении имён создаётся уникальное имя, чтобы ничего не перезаписать.
+\n• Во время импорта показывается процент выполнения.
+\nПеренос на новый телефон: сделайте полную копию на старом устройстве, передайте архив любым способом, на новом устройстве установите приложение, пройдите настройку и выполните импорт. Либо используйте облако — раздел 15."
+                            android:textSize="20sp"
+                            android:textColor="?attr/textSecondaryColor"
+                            android:lineSpacingExtra="4dp"
+                            android:layout_marginBottom="12dp" />
+
+                        <ImageView
+                            android:id="@+id/shot_21_export_menu"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:adjustViewBounds="true"
+                            android:scaleType="fitCenter"
+                            android:src="@drawable/shot_21_export_menu"
+                            android:contentDescription="Меню экспорта и импорта"
+                            android:layout_marginBottom="12dp" />
+
+                        <ImageView
+                            android:id="@+id/shot_22_import_progress"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:adjustViewBounds="true"
+                            android:scaleType="fitCenter"
+                            android:src="@drawable/shot_22_import_progress"
+                            android:contentDescription="Экспорт по дате и индикатор импорта" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- ==================== 15. ОБЛАКО ==================== -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/section_15"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp"
+                    app:cardCornerRadius="8dp"
+                    app:cardElevation="2dp"
+                    app:cardBackgroundColor="?attr/cardBackground">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="16dp">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="15. Облако и синхронизация"
+                            android:gravity="center"
+                            android:textSize="18sp"
+                            android:textStyle="bold"
+                            android:textColor="?attr/textPrimaryColor"
+                            android:layout_marginBottom="8dp" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="\nНеобязательная функция. Приложение полностью работает без неё, но с облаком резервные копии создаются сами, а на новом телефоне данные возвращаются в несколько нажатий.
+\nГде найти: Настройки → «Облако и синхронизация».
+\nКакие сервисы поддерживаются:
+\n• Яндекс Диск.
+\n• Облако Mail.ru.
+\n• Другой WebDAV — например, свой сервер Nextcloud. Для него адрес вводится вручную и должен начинаться с https://
+\nСамое важное про пароль. Основной пароль от аккаунта не подходит — сервисы его сторонним приложениям не передают. Нужен специальный пароль приложения, он создаётся один раз в настройках аккаунта и даёт доступ только к файлам, не к почте.
+\n• Яндекс Диск: откройте Яндекс ID → Безопасность → Доступ к вашим данным → Пароли приложений. Тип пароля выберите «Файлы WebDAV», задайте название, например «Аппик». Пароль показывается один раз — скопируйте его сразу. В поле логина вводите свой логин на Яндексе. Доступ по этому протоколу доступен на тарифах Яндекс 360.
+\n• Облако Mail.ru: настройки аккаунта → пароль и безопасность → пароли для внешних приложений. Создайте пароль и вставьте его в приложение. В поле логина вводите полный адрес почты. Для создания пароля к аккаунту должен быть привязан номер телефона.
+\n• Свой WebDAV: адрес сервера, логин и пароль (или пароль приложения, если сервер их использует).
+\nПоля на экране:
+\n• Облачный сервис — выбор из списка.
+\n• Адрес сервера — появляется только для варианта «Другой WebDAV».
+\n• Логин и Пароль приложения.
+\n• Папка в облаке — по умолчанию «Appic». В ней будет создана подпапка с копиями. Можно указать свою, чтобы данные лежали отдельно от других файлов.
+\n• Кнопка «Где взять пароль приложения?» откроет нужную страницу сервиса в браузере.
+\n• Кнопка «Проверить подключение» — обязательно нажмите её после заполнения. Она проверяет логин и пароль и создаёт папку. Если что-то не так, появится понятное сообщение.
+\nЧто делают кнопки:
+\n• «Синхронизировать сейчас» — сначала забирает свежую копию из облака и объединяет её с данными на устройстве, затем создаёт новую копию и отправляет её в облако. Так изменения с двух устройств не теряются.
+\n• «Восстановить из облака» — только скачивает последнюю копию и объединяет с текущими данными. Это основной сценарий для нового телефона: установили приложение, подключили то же облако, нажали «Восстановить».
+\n• «Отключить облако» — удаляет логин и пароль с этого устройства. Сами копии в облаке остаются.
+\nАвтосинхронизация:
+\n• Переключатель «Автосинхронизация» включает обмен примерно раз в час, и только когда есть интернет.
+\n• В строке состояния видно сервис, папку, время последней синхронизации и включена ли автосинхронизация.
+\nЧто нужно знать:
+\n• Это обмен резервными копиями, а не мгновенная синхронизация. Изменения появятся на втором устройстве после ближайшего обмена — или сразу, если нажать «Синхронизировать сейчас».
+\n• Если одну и ту же запись изменили на двух устройствах, победит версия с более поздним временем изменения.
+\n• В облаке хранятся пять последних копий, более старые удаляются автоматически. Учтите: файлы, удалённые по этому протоколу, не попадают в корзину облака.
+\n• Каждая копия — это вся база и все файлы. При большой коллекции фото и видео обмен может занимать время и трафик; в таком случае удобнее оставить автосинхронизацию выключенной и нажимать кнопку вручную.
+\n• Пароль приложения хранится на устройстве в зашифрованном виде."
+                            android:textSize="20sp"
+                            android:textColor="?attr/textSecondaryColor"
+                            android:lineSpacingExtra="4dp"
+                            android:layout_marginBottom="12dp" />
+
+                        <ImageView
+                            android:id="@+id/shot_23_cloud_settings"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:adjustViewBounds="true"
+                            android:scaleType="fitCenter"
+                            android:src="@drawable/shot_23_cloud_settings"
+                            android:contentDescription="Экран Облако"
+                            android:layout_marginBottom="12dp" />
+
+                        <ImageView
+                            android:id="@+id/shot_24_cloud_sync_progress"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:adjustViewBounds="true"
+                            android:scaleType="fitCenter"
+                            android:src="@drawable/shot_24_cloud_sync_progress"
+                            android:contentDescription="Синхронизация в процессе" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- ==================== 16. НАСТРОЙКИ ==================== -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/section_16"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp"
+                    app:cardCornerRadius="8dp"
+                    app:cardElevation="2dp"
+                    app:cardBackgroundColor="?attr/cardBackground">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="16dp">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="16. Настройки"
+                            android:gravity="center"
+                            android:textSize="18sp"
+                            android:textStyle="bold"
+                            android:textColor="?attr/textPrimaryColor"
+                            android:layout_marginBottom="8dp" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="\nОткрываются через меню (три точки) → «Настройки».
+\n📌 Основные:
+\n• «Переименовать термины» — снова открыть мастер настройки, но уже с заполненными значениями. Можно поменять названия объектов и записей, типы основных полей, состав и порядок дополнительных полей.
+\n• «Облако и синхронизация» — подключить Яндекс Диск, Облако Mail.ru или свой WebDAV. Подробно — в разделе 15.
+\n🎨 Внешний вид:
+\n• Тема — Светлая, Тёмная или Системная (как на телефоне).
+\n• Цветовая схема — шесть вариантов: По умолчанию, Оранжевая, Космос, Лето, Осень, Праздничная. Меняет основной цвет приложения; экран перерисуется сразу.
+\n• Настройка заставки — выбрать картинку из галереи, которая будет показываться при запуске. Слева отображается миниатюра текущей заставки.
+\n• Сбросить заставку — вернуть стандартную иконку приложения.
+\n📏 Размеры шрифтов (ползунки, значение в sp):
+\n• Размер заголовков — названия карточек и полей.
+\n• Размер описаний — текст содержимого и подсказок.
+\n• Размер шрифта в полях ввода.
+\n• Размер текста заголовка экрана в верхней панели.
+\nРядом с ползунком видно образец «Aa» — он меняется сразу, чтобы вы понимали, каким будет текст.
+\n🗂 Карточки (ползунки, значение в dp):
+\n• Внешние отступы — расстояние вокруг карточки.
+\n• Внутренние отступы — расстояние от содержимого до краёв карточки.
+\n• Радиус скругления углов.
+\n• Высота тени.
+\n♻️ Сброс:
+\n• «Сбросить настройки» — вернуть все параметры внешнего вида к значениям по умолчанию. Данные, записи и файлы при этом не затрагиваются.
+\nℹ️ Информация:
+\n• «О приложении» — возможности, версия и автор. Подробно — в разделе 17.
+\nВсе настройки применяются сразу и сохраняются между запусками. Размеры шрифтов и отступы действуют на все экраны со списками и формами."
+                            android:textSize="20sp"
+                            android:textColor="?attr/textSecondaryColor"
+                            android:lineSpacingExtra="4dp"
+                            android:layout_marginBottom="12dp" />
+
+                        <ImageView
+                            android:id="@+id/shot_25_settings_top"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:adjustViewBounds="true"
+                            android:scaleType="fitCenter"
+                            android:src="@drawable/shot_25_settings_top"
+                            android:contentDescription="Настройки, верхняя часть"
+                            android:layout_marginBottom="12dp" />
+
+                        <ImageView
+                            android:id="@+id/shot_26_settings_sliders"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:adjustViewBounds="true"
+                            android:scaleType="fitCenter"
+                            android:src="@drawable/shot_26_settings_sliders"
+                            android:contentDescription="Настройки, ползунки" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- ==================== 17. О ПРИЛОЖЕНИИ ==================== -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/section_17"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp"
+                    app:cardCornerRadius="8dp"
+                    app:cardElevation="2dp"
+                    app:cardBackgroundColor="?attr/cardBackground">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="16dp">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="17. Экран «О приложении»"
+                            android:gravity="center"
+                            android:textSize="18sp"
+                            android:textStyle="bold"
+                            android:textColor="?attr/textPrimaryColor"
+                            android:layout_marginBottom="8dp" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="\nНаходится в самом низу настроек, в разделе «Информация».
+\nНа экране:
+\n• Иконка и название приложения.
+\n• Номер текущей версии — берётся автоматически, его полезно знать при обращении за поддержкой.
+\n• Краткое описание возможностей: универсальный конструктор, как устроены объекты и записи, 12 типов полей, поиск и отчёты, хранение данных и облако, настройка внешнего вида.
+\n• Карточка «Автор» — Букин В.В. Идея, разработка и дизайн приложения.
+\nСтрелка «назад» в верхней панели возвращает в настройки."
+                            android:textSize="20sp"
+                            android:textColor="?attr/textSecondaryColor"
+                            android:lineSpacingExtra="4dp"
+                            android:layout_marginBottom="12dp" />
+
+                        <ImageView
+                            android:id="@+id/shot_27_about"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:adjustViewBounds="true"
+                            android:scaleType="fitCenter"
+                            android:src="@drawable/shot_27_about"
+                            android:contentDescription="Экран О приложении" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- ==================== 18. СОВЕТЫ ==================== -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/section_18"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp"
+                    app:cardCornerRadius="8dp"
+                    app:cardElevation="2dp"
+                    app:cardBackgroundColor="?attr/cardBackground">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="16dp">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="18. Полезные советы"
+                            android:gravity="center"
+                            android:textSize="18sp"
+                            android:textStyle="bold"
+                            android:textColor="?attr/textPrimaryColor"
+                            android:layout_marginBottom="8dp" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="
+\n💡 Делайте резервные копии регулярно. Самый простой путь — подключить своё облако и включить автосинхронизацию. Если не хотите интернет — сохраняйте архив в файл раз в неделю.
+\n💡 Называйте объекты и записи так, как удобно вам. Приложение подстроит под эти слова все заголовки и меню — учёт станет понятнее.
+\n💡 Используйте группы для порядка. Если объектов много — разбейте их по категориям: локациям, типам, ответственным. Внутри объекта группируйте записи по годам или видам работ.
+\n💡 Типовые записи не заполняйте повторно. Создайте одну и используйте «Копировать в…» для остальных объектов — копия придёт со всеми файлами и её можно отредактировать.
+\n💡 Дополнительные поля — это не только «Ремонты». Числа подойдут для расходников и пробегов, даты — для сроков, рейтинги — для оценок, списки — для статусов. По ним же автоматически появятся отчёты.
+\n💡 Поля типов «Число», «Рейтинг» и «Прогресс» дают готовые отчёты с суммой и средним. Если хотите видеть аналитику — выбирайте эти типы вместо текста.
+\n💡 Красная точка на карточке — напоминание о непрочитанной записи. Открытие записи снимает отметку.
+\n💡 Меняйте размеры шрифтов и отступы карточек под себя: на большом экране можно уместить больше, а для чтения с расстояния — увеличить текст.
+\n💡 Заставка настраивается один раз, и приложение будет открываться с вашей картинкой.
+\n💡 Порядок полей в форме записи задаётся перетаскиванием на шаге 3 настройки. Поставьте самые нужные наверх.
+\n💡 Приложение работает оффлайн. Данные лежат на устройстве; в облако они уходят только если вы сами его подключите — и только в ваш собственный аккаунт."
+                            android:textSize="20sp"
+                            android:textColor="?attr/textSecondaryColor"
+                            android:lineSpacingExtra="4dp" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- ==================== 19. ЕСЛИ НЕ РАБОТАЕТ ==================== -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/section_19"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp"
+                    app:cardCornerRadius="8dp"
+                    app:cardElevation="2dp"
+                    app:cardBackgroundColor="?attr/cardBackground">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="16dp">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="19. Если что-то не работает"
+                            android:gravity="center"
+                            android:textSize="18sp"
+                            android:textStyle="bold"
+                            android:textColor="?attr/textPrimaryColor"
+                            android:layout_marginBottom="8dp" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="
+\n💡 Облако: «Неверный логин или пароль приложения».
+\nСкорее всего введён основной пароль от аккаунта. Создайте пароль приложения (Яндекс — тип «Файлы WebDAV», Mail.ru — пароль для внешнего приложения) и вставьте его. Проверьте, что в логине нет лишних пробелов; для Mail.ru нужен полный адрес почты.
+\n💡 Облако не подключается к Яндекс Диску.
+\nДоступ по этому протоколу доступен на тарифах Яндекс 360. Проверьте тариф или используйте Облако Mail.ru либо свой WebDAV-сервер.
+\n💡 Запись пропала из списка после переноса.
+\nОна в том объекте и группе, которые вы выбрали. Найдите её через поиск по заголовку — подсказка в результатах покажет, где она лежит.
+\n💡 При переносе появляется «Запись уже в этом месте».
+\nВыбран тот же объект и та же группа. Выберите другое место или используйте «Копировать в…», если нужен дубликат.
+\n💡 Показатели в статистике не совпадают с ожиданием.
+\nПроверьте область и период сверху. При выборе одного объекта считается только он: его группы и все его записи, включая лежащие внутри групп.
+\n💡 Документ не открывается.
+\nНа устройстве нет приложения, которое умеет показывать этот формат. Установите просмотрщик PDF или офисное приложение.
+\n💡 Фото или видео не открывается.
+\nФайл мог быть удалён с устройства другим приложением. Проверьте, не чистили ли вы память; восстановите данные из резервной копии.
+\n💡 Импорт прошёл, но ничего не добавилось.
+\nЗначит эти объекты и записи уже есть, а версии в архиве не новее. Это нормальная работа режима объединения — ничего не потеряно и не задвоено.
+\n💡 Сменил тип поля — значения исчезли.
+\nПриложение предупреждает об этом перед сменой: старые значения несовместимы с новым типом и очищаются. Если данные нужны — сначала сделайте экспорт, потом меняйте тип.
+\n💡 Разрешил камеру, но съёмка не запускается.
+\nПроверьте разрешение в настройках Android: приложение должно иметь доступ к камере. Разрешение используется только для съёмки фото и видео."
+                            android:textSize="20sp"
+                            android:textColor="?attr/textSecondaryColor"
+                            android:lineSpacingExtra="4dp" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- ==================== ФУТЕР ==================== -->
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp"
+                    app:cardCornerRadius="8dp"
+                    app:cardElevation="2dp"
+                    app:cardBackgroundColor="?attr/cardBackground">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="16dp">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Главный принцип"
+                            android:gravity="center"
+                            android:textSize="18sp"
+                            android:textStyle="bold"
+                            android:textColor="?attr/textPrimaryColor"
+                            android:layout_marginBottom="8dp" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Все функции устроены одинаково: долгое нажатие на карточке открывает меню действий, кнопки внизу экрана добавляют новое, ручка слева меняет порядок. Если сомневаетесь — попробуйте долгое нажатие."
+                            android:textSize="20sp"
+                            android:textColor="?attr/textSecondaryColor"
+                            android:lineSpacingExtra="4dp" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:gravity="center"
+                    android:text="Аппик · автор Букин В.В. \n© Букин В.В., 2026. Все права защищены."
+                    android:textSize="14sp"
+                    android:textColor="?attr/textSecondaryColor" />
+
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+
+        <!-- ==================== КНОПКА «ВВЕРХ» ==================== -->
+        <com.google.android.material.floatingactionbutton.FloatingActionButton
+            android:id="@+id/btn_scroll_up"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom|end"
+            android:layout_margin="16dp"
+            android:contentDescription="Вернуться к содержанию"
+            android:visibility="gone"
+            app:backgroundTint="?attr/colorPrimary"
+            app:tint="?attr/colorOnPrimary"
+            app:srcCompat="@drawable/ic_arrow_up"
+            app:maxImageSize="28dp"
+            app:elevation="6dp" />
+
+    </FrameLayout>
+</LinearLayout>
