@@ -1,0 +1,26 @@
+package com.example.appic.activities
+
+import android.content.Intent
+import android.net.Uri
+import android.os.Bundle
+import android.widget.Toast
+import androidx.appcompat.app.AppCompatActivity
+
+class HelpActivity : AppCompatActivity() {
+    
+    // Вставь сюда свою ссылку
+    private val HELP_URL = "https://raw.githubusercontent.com/твой-ник/имя-репозитория/main/help.html"
+    
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        
+        try {
+            val intent = Intent(Intent.ACTION_VIEW, Uri.parse(HELP_URL))
+            startActivity(intent)
+        } catch (e: Exception) {
+            Toast.makeText(this, "Не удалось открыть страницу помощи", Toast.LENGTH_LONG).show()
+        }
+        
+        finish()
+    }
+}
