@@ -5,14 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Appic — подробное руководство пользователя</title>
 <!--
-  КАК ВСТАВИТЬ СКРИНШОТЫ:
-  Все места под картинки помечены блоком <div class="ph">…</div> внутри <figure class="shot">.
-  Чтобы вставить настоящий скриншот, замените блок .ph на:
-  <img src="img/01_main.png" alt="Главный экран" style="max-width:100%;border-radius:10px">
+  Картинки лежат в папке images/ рядом с этим файлом.
+  Пути относительные: images/имя_файла — так работает и на GitHub Pages, и локально.
 -->
 <style>
 *{box-sizing:border-box}
-body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.65;color:#22262b;background:#f6f7f9}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.65;color:#22262b;background:#f6f7f9;overflow-x:hidden}
 .hero{background:linear-gradient(135deg,#3f6fb5,#274b7e);color:#fff;padding:48px 20px;text-align:center}
 .hero h1{margin:0 0 8px;font-size:2rem}
 .lead{max-width:780px;margin:0 auto;opacity:.93}
@@ -33,14 +32,24 @@ p{margin:8px 0}
 .warn{background:#fff6e8;border-color:#f2d9ae;color:#6b4a12}
 .note{background:#eef2f8;border-color:#ccd6e4;color:#2f3d52}
 .shot{margin:16px 0}
-.ph{min-height:200px;border:2px dashed #b9c2cc;border-radius:10px;background:#f0f2f5;display:flex;align-items:center;justify-content:center;text-align:center;color:#6a7480;padding:12px;font-size:.95rem}
+.shot img{display:block;margin:0 auto;height:auto}
 figcaption{font-size:.85rem;color:#6a7480;margin-top:6px;text-align:center}
-table{border-collapse:collapse;width:100%;margin:12px 0}
-th,td{border:1px solid #dde2e8;padding:8px 10px;text-align:left;vertical-align:top}
+/* Таблица всегда по ширине экрана, длинные слова переносятся */
+table{border-collapse:collapse;width:100%;margin:12px 0;table-layout:fixed}
+th,td{border:1px solid #dde2e8;padding:8px 10px;text-align:left;vertical-align:top;word-wrap:break-word;overflow-wrap:break-word}
 th{background:#f0f3f7}
 li{margin:6px 0}
 footer{text-align:center;color:#7a828c;font-size:.85rem;padding:24px 0 40px}
-@media(max-width:640px){.toc ol{columns:1}}
+/* ===== Мобильная версия ===== */
+@media(max-width:640px){
+  .toc ol{columns:1}
+  .hero{padding:36px 14px}
+  .hero h1{font-size:1.55rem}
+  section{padding:18px 14px 22px}
+  th,td{padding:6px 8px;font-size:.92rem}
+  th:first-child,td:first-child{width:38%}
+  .shot img{max-width:100%!important}
+}
 </style>
 </head>
 <body>
@@ -93,14 +102,10 @@ footer{text-align:center;color:#7a828c;font-size:.85rem;padding:24px 0 40px}
     <tr><td>Дополнительное поле</td><td>Поле, которое вы создали сами: число, дата, список, рейтинг, прогресс и т.д.</td></tr>
     <tr><td>Метка «не прочитано»</td><td>Значок на карточке: запись ещё не открывали (или её обновил импорт/синхронизация). Откройте запись — метка исчезнет.</td></tr>
   </table>
-
-  
   <figure class="shot">
-  <img src="images/shema.png" alt="Структура данных приложения" style="max-width:100%;border-radius:10px">
-  <figcaption>Рис. 1. Структура данных приложения</figcaption>
-</figure>
-
-  
+    <img src="images/shema.png" alt="Структура данных приложения">
+    <figcaption>Рис. 1. Структура данных приложения</figcaption>
+  </figure>
 </section>
 
 <section id="start">
@@ -118,18 +123,14 @@ footer{text-align:center;color:#7a828c;font-size:.85rem;padding:24px 0 40px}
   Порядок меняется перетаскиванием за полосатую ручку.</p>
   <div class="tip">Все эти настройки можно изменить позже: <span class="ui">Настройки</span> →
   «Изменить названия и поля».</div>
-
-  
   <figure class="shot">
-   <img src="images/1.PNG" alt="шаг 1 начальной настройки с полями терминов" style="max-width:100%;border-radius:10px">
-    <figcaption>Рис. 2. Начальная настройка</figcaption>
+    <img src="images/1.PNG" alt="Шаг 1 начальной настройки: названия">
+    <figcaption>Рис. 2. Начальная настройка, шаг 1</figcaption>
   </figure>
-  
- <figure class="shot">
-  <img src="images/2.PNG" alt="шаг 2 начальной настройки с полями терминов" style="max-width:100%;border-radius:10px">
-   <figcaption>Рис. 3. Начальная настройка</figcaption>
-</figure>
-  
+  <figure class="shot">
+    <img src="images/2.PNG" alt="Шаг 2 начальной настройки: типы полей">
+    <figcaption>Рис. 3. Начальная настройка, шаг 2</figcaption>
+  </figure>
 </section>
 
 <section id="main">
@@ -148,15 +149,13 @@ footer{text-align:center;color:#7a828c;font-size:.85rem;padding:24px 0 40px}
     <li><b>Долгое нажатие на объект:</b> изменить, удалить (в корзину), поделиться, сохранить архив, переместить в группу, выбрать несколько.</li>
     <li><b>Долгое нажатие на группу объектов:</b> изменить, удалить, поделиться, сохранить архив.</li>
   </ul>
-  <p>Сверху на панели: значок корзины и меню «три точки» (см. раздел 19).</p>
-
- <figure class="shot">
-  <img src="images/main_screen.PNG" alt="главный экран со списком групп и объектов" style="max-width:100%;border-radius:10px">
-   <figcaption>Рис. 3. Главный экран  </figcaption>
-</figure>
-
-  
-
+  <p>Снизу на экране — круглые кнопки: поиск, корзина, добавить группу и добавить объект.
+  Сверху — меню «три точки» (см. раздел 19).</p>
+  <figure class="shot">
+    <img src="images/main_screen.PNG" alt="Главный экран со списком групп и объектов">
+    <figcaption>Рис. 4. Главный экран</figcaption>
+  </figure>
+</section>
 
 <section id="machine">
   <h2>4. Экран объекта: записи и группы записей</h2>
@@ -169,14 +168,12 @@ footer{text-align:center;color:#7a828c;font-size:.85rem;padding:24px 0 40px}
     <li><b>Долгое нажатие на группу записей:</b> изменить, удалить, поделиться, сохранить.</li>
   </ul>
   <p>Экран группы записей устроен так же, но показывает только записи этой группы.</p>
+  <figure class="shot">
+    <img src="images/scr4.PNG" alt="Экран объекта с группами записей и карточками записей">
+    <figcaption>Рис. 5. Экран объекта</figcaption>
+  </figure>
+</section>
 
-
-<figure class="shot">
-  <img src="images/scr4.PNG" alt=" экран объекта с группами записей и карточками записей" style="max-width:100%;border-radius:10px">
-   <figcaption>Рис.  4. Экран объекта</figcaption>
-</figure>
-  
-  
 <section id="record">
   <h2>5. Запись: поля, фото, документы</h2>
   <p>Экран записи — главная рабочая страница. Сверху — заголовок и содержимое, ниже — ваши дополнительные поля.</p>
@@ -201,14 +198,10 @@ footer{text-align:center;color:#7a828c;font-size:.85rem;padding:24px 0 40px}
     <li>Крестик на миниатюре удаляет файл (с подтверждением), нажатие на миниатюру открывает просмотр.</li>
   </ol>
   <p>Нажмите <span class="ui">Сохранить</span> — запись попадёт в список. Открыв запись, вы снимаете метку «не прочитано».</p>
-
-
-
-<figure class="shot">
-  <img src="images/18.PNG" alt="экран редактирования записи с полями и миниатюрами фото" style="max-width:100%;border-radius:10px">
-   <figcaption>Рис. 5. Экран записи</figcaption>
-</figure>
-  
+  <figure class="shot">
+    <img src="images/18.PNG" alt="Экран редактирования записи с полями и миниатюрами фото">
+    <figcaption>Рис. 6. Экран записи</figcaption>
+  </figure>
 </section>
 
 <section id="media">
@@ -219,15 +212,10 @@ footer{text-align:center;color:#7a828c;font-size:.85rem;padding:24px 0 40px}
     <li>Видео проигрывается прямо здесь: кнопка play/pause, полоса перемотки, кнопки «±10 секунд»,
     громкость и скорость (0.5x–2x). Нажатие на видео скрывает и показывает панель управления.</li>
   </ul>
-
-  
-  
-
-<figure class="shot">
-  <img src="galerey.PNG" alt="галерея с открытым видео и панелью управления" style="max-width:100%;border-radius:10px">
-   <figcaption>Рис. 6. Просмотр медиа</figcaption>
-</figure>
-
+  <figure class="shot">
+    <img src="images/galerey.PNG" alt="Галерея с открытым видео и панелью управления">
+    <figcaption>Рис. 7. Просмотр медиа</figcaption>
+  </figure>
 </section>
 
 <section id="publish">
@@ -239,26 +227,21 @@ footer{text-align:center;color:#7a828c;font-size:.85rem;padding:24px 0 40px}
     <li>При желании включите фотографии: все или только отмеченные галочками.</li>
     <li>Нажмите готово — приложение соберёт файл и предложит: сохранить на устройство, отправить или закрыть.</li>
   </ol>
-  
- <figure class="shot">
-  <img src="31.PNG" alt="экран публикации с выбором типа документа и фото" style="max-width:100%;border-radius:10px">
-   <figcaption>Рис. 7. Публикация</figcaption>
-</figure>
-    
-  
+  <figure class="shot">
+    <img src="images/31.PNG" alt="Экран публикации с выбором типа документа и фото">
+    <figcaption>Рис. 8. Публикация</figcaption>
+  </figure>
 </section>
 
 <section id="search">
   <h2>8. Поиск</h2>
-  <p>Значок лупы открывает общий поиск. Он ищет по названиям объектов и групп, по заголовкам и тексту записей
-  и даже по значениям дополнительных полей. Результаты помечены типом («Объект», «Группа», «Запись»);
-  нажатие открывает найденное.</p>
-
- <figure class="shot">
-  <img src="poisk.PNG" alt="экран поиска со списком результатов" style="max-width:100%;border-radius:10px">
-   <figcaption>Рис. 8. Поиск</figcaption>
-</figure>
-  
+  <p>Кнопка с лупой внизу главного экрана открывает общий поиск. Он ищет по названиям объектов и групп,
+  по заголовкам и тексту записей и даже по значениям дополнительных полей. Результаты помечены типом
+  («Объект», «Группа», «Запись»); нажатие открывает найденное.</p>
+  <figure class="shot">
+    <img src="images/poisk.PNG" alt="Экран поиска со списком результатов">
+    <figcaption>Рис. 9. Поиск</figcaption>
+  </figure>
 </section>
 
 <section id="filters">
@@ -275,14 +258,10 @@ footer{text-align:center;color:#7a828c;font-size:.85rem;padding:24px 0 40px}
   <p>Кнопки <span class="ui">Сбросить</span> и <span class="ui">Применить</span> внизу экрана.
   Пока фильтр или сортировка активны, под заголовком видно «Показано X из Y», а перетаскивание
   отключается (иначе порядок «сбился» бы).</p>
-
-  
   <figure class="shot">
-    <img src="34.PNG" alt="экран фильтров записей с блоками условий" style="max-width:100%;border-radius:10px">    
-    <figcaption>Рис. 9. Фильтры</figcaption>
+    <img src="images/34.PNG" alt="Экран фильтров записей с блоками условий">
+    <figcaption>Рис. 10. Фильтры</figcaption>
   </figure>
-
-  
 </section>
 
 <section id="bulk">
@@ -295,25 +274,24 @@ footer{text-align:center;color:#7a828c;font-size:.85rem;padding:24px 0 40px}
   </ol>
   <div class="warn">Массовое удаление переносит всё выбранное в корзину — оттуда ещё можно восстановить.</div>
   <figure class="shot">
-
-     <img src="mass_deist.PNG" alt="режим выделения с нижней панелью действий" style="max-width:100%;border-radius:10px">
-      <figcaption>Рис. 10. Массовые операции</figcaption>
+    <img src="images/mass_deist.PNG" alt="Режим выделения с нижней панелью действий">
+    <figcaption>Рис. 11. Массовые операции</figcaption>
   </figure>
 </section>
 
 <section id="trash">
   <h2>11. Корзина</h2>
-  <p>Значок корзины на главном экране открывает список удалённого: объекты, группы объектов,
+  <p>Кнопка с корзиной внизу главного экрана открывает список удалённого: объекты, группы объектов,
   группы записей и записи с датой удаления. Удалённый объект уносит с собой свои группы и записи —
   и восстановится тоже всё вместе.</p>
   <ul>
-    <li><span class="ui">Восстановить</span> — вернуть item на прежнее место.</li>
+    <li><span class="ui">Восстановить</span> — вернуть удалённое на прежнее место.</li>
     <li><span class="ui">Удалить</span> — стереть навсегда, без возврата.</li>
     <li><span class="ui">Очистить корзину</span> — стереть всё содержимое навсегда.</li>
   </ul>
   <figure class="shot">
-<img src="33.PNG" alt="экран корзины со списком удалённого" style="max-width:100%;border-radius:10px">
-   <figcaption>Рис. 11. Корзина</figcaption>
+    <img src="images/33.PNG" alt="Экран корзины со списком удалённого">
+    <figcaption>Рис. 12. Корзина</figcaption>
   </figure>
 </section>
 
@@ -324,10 +302,8 @@ footer{text-align:center;color:#7a828c;font-size:.85rem;padding:24px 0 40px}
   (объект · группа). Кнопка «По полю» выбирает, по какой дате строить календарь: заголовок, содержимое,
   дополнительное поле-дата или дата создания. Кнопки листают месяцы и возвращают к «сегодня».</p>
   <figure class="shot">
-
-    <img src="49.PNG" alt="календарь с сеткой месяца и списком записей дня" style="max-width:100%;border-radius:10px">
-   
-    <figcaption>Рис. 12. Календарь</figcaption>
+    <img src="images/49.PNG" alt="Календарь с сеткой месяца и списком записей дня">
+    <figcaption>Рис. 13. Календарь</figcaption>
   </figure>
 </section>
 
@@ -349,18 +325,12 @@ footer{text-align:center;color:#7a828c;font-size:.85rem;padding:24px 0 40px}
   </ol>
   <p>Сохранённые отчёты попадают в список «Мои отчёты»: нажатие открывает отчёт, долгое нажатие — действия с ним.</p>
   <figure class="shot">
-
-     <img src="39.PNG" alt="экран статистики с карточками и графиком отчёта" style="max-width:50%;border-radius:10px">
-    
-    <figcaption>Рис. 13. Статистика</figcaption>
+    <img src="images/39.PNG" alt="Экран статистики с карточками отчётов">
+    <figcaption>Рис. 14. Статистика: список отчётов</figcaption>
   </figure>
-
-
   <figure class="shot">
-
-     <img src="52.PNG" alt="экран статистики с карточками и графиком отчёта" style="max-width:50%;border-radius:10px">
-    
-    <figcaption>Рис. 13. Статистика</figcaption>
+    <img src="images/52.PNG" alt="Готовый отчёт с графиком и таблицей">
+    <figcaption>Рис. 15. Статистика: готовый отчёт</figcaption>
   </figure>
 </section>
 
@@ -376,9 +346,8 @@ footer{text-align:center;color:#7a828c;font-size:.85rem;padding:24px 0 40px}
   </ul>
   <div class="warn">Импорт с заменой сначала стирает текущие данные — используйте его только если уверены.</div>
   <figure class="shot">
-     <img src="48.PNG" alt="диалог выбора папки для сохранения архива" style="max-width:100%;border-radius:10px">
-    
-    <figcaption>Рис. 14. Экспорт</figcaption>
+    <img src="images/48.PNG" alt="Диалог выбора папки для сохранения архива">
+    <figcaption>Рис. 16. Экспорт</figcaption>
   </figure>
 </section>
 
@@ -393,9 +362,8 @@ footer{text-align:center;color:#7a828c;font-size:.85rem;padding:24px 0 40px}
     <li>Переключатель автосинхронизации задаёт период: каждый час, день или неделя; о завершении придёт тихое уведомление.</li>
   </ol>
   <figure class="shot">
-
-    <img src="53.PNG" alt="экран настроек облака со статусом синхронизации" style="max-width:100%;border-radius:10px">
-      <figcaption>Рис. 15. Облако</figcaption>
+    <img src="images/53.PNG" alt="Экран настроек облака со статусом синхронизации">
+    <figcaption>Рис. 17. Облако</figcaption>
   </figure>
 </section>
 
@@ -406,14 +374,13 @@ footer{text-align:center;color:#7a828c;font-size:.85rem;padding:24px 0 40px}
   Приложение раз в день проверит записи и покажет уведомление «Завтра: Замена фильтров · Станок 5»;
   нажатие откроет нужную запись.</p>
   <figure class="shot">
-    <img src="51.PNG" alt="диалог настроек напоминаний и пример уведомления" style="max-width:50%;border-radius:10px">
-    <figcaption>Рис. 16. Напоминания</figcaption>
+    <img src="images/51.PNG" alt="Диалог настроек напоминаний">
+    <figcaption>Рис. 18. Настройки напоминаний</figcaption>
   </figure>
-<figure class="shot">
-    <img src="54.PNG" alt="диалог настроек напоминаний и пример уведомления" style="max-width:50%;border-radius:10px">
-    <figcaption>Рис. 16. Напоминания</figcaption>
+  <figure class="shot">
+    <img src="images/54.PNG" alt="Пример уведомления о дате">
+    <figcaption>Рис. 19. Уведомление напоминания</figcaption>
   </figure>
-  
 </section>
 
 <section id="widget">
@@ -421,16 +388,14 @@ footer{text-align:center;color:#7a828c;font-size:.85rem;padding:24px 0 40px}
   <p>Добавьте виджет Appic на домашний экран телефона: он покажет 5 последних записей или ближайшие дела.
   Нажатие на строку открывает запись, кнопка «+» — приложение. Нажатие на заголовок виджета открывает его настройки:
   режим, фон, цвет и размер текста.</p>
-  
   <figure class="shot">
-    <img src="55.PNG" alt="виджет на рабочем столе и экран его настроек" style="max-width:50%;border-radius:10px">
-    <figcaption>Рис. 17. Виджет</figcaption>
+    <img src="images/55.PNG" alt="Виджет на рабочем столе">
+    <figcaption>Рис. 20. Виджет</figcaption>
   </figure>
-<figure class="shot">
-    <img src="56.PNG" alt="виджет на рабочем столе и экран его настроек" style="max-width:50%;border-radius:10px">
-    <figcaption>Рис. 17.1. Виджет</figcaption>
+  <figure class="shot">
+    <img src="images/56.PNG" alt="Экран настроек виджета">
+    <figcaption>Рис. 21. Настройки виджета</figcaption>
   </figure>
-  
 </section>
 
 <section id="settings">
@@ -445,13 +410,10 @@ footer{text-align:center;color:#7a828c;font-size:.85rem;padding:24px 0 40px}
     <li><b>Сброс:</b> вернуть все настройки оформления к исходным.</li>
   </ul>
   <p>Там же находятся «Изменить названия и поля», «Облако», «Напоминания» и «О приложении».</p>
-  
   <figure class="shot">
-    <img src="set2.PNG" alt="экран настроек с ползунками" style="max-width:100%;border-radius:10px">
-    
-    <figcaption>Рис. 18. Настройки</figcaption>
+    <img src="images/set2.PNG" alt="Экран настроек с ползунками">
+    <figcaption>Рис. 22. Настройки</figcaption>
   </figure>
-  
 </section>
 
 <section id="menu">
@@ -471,8 +433,8 @@ footer{text-align:center;color:#7a828c;font-size:.85rem;padding:24px 0 40px}
     <tr><td>Глобус/документ</td><td>Публикация (только внутри сохранённой записи)</td></tr>
   </table>
   <figure class="shot">
-    <img src="57.PNG" alt="открытое меню «три точки» со столбиком иконок" style="max-width:100%;border-radius:10px">
-    <figcaption>Рис. 19. Меню действий</figcaption>
+    <img src="images/57.PNG" alt="Открытое меню «три точки» со столбиком иконок">
+    <figcaption>Рис. 23. Меню действий</figcaption>
   </figure>
 </section>
 
@@ -487,7 +449,7 @@ footer{text-align:center;color:#7a828c;font-size:.85rem;padding:24px 0 40px}
   <h3>Почему не перетаскиваются карточки?</h3>
   <p>Значит, включён фильтр или сортировка (под заголовком видно «Показано X из Y»). Сбросьте фильтр — перетаскивание вернётся.</p>
   <h3>Куда пропало удалённое?</h3>
-  <p>В корзину: значок корзины на главном экране. Оттуда можно восстановить или стереть навсегда.</p>
+  <p>В корзину: кнопка с корзиной на главном экране. Оттуда можно восстановить или стереть навсегда.</p>
   <h3>Как перенести данные на новый телефон?</h3>
   <p>Два способа: экспорт архива и импорт на новом устройстве либо облачная синхронизация (раздел 15).</p>
   <h3>Что за точка на карточке?</h3>
